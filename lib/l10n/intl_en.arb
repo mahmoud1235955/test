@@ -1,0 +1,31 @@
+{
+  "start_screen_title": "Welcome to the Localization App",
+  "change_language_discription": "Select your preferred language",
+  "settings_screen_title": "Settings",
+  "change_language_description": "Choose the language for the app interface",
+      "pageHomeWelcomeGender": "{gender, select, male {Hi man!} female {Hi woman!} other {Hi there!}}",
+      "commonCurrentDateTime": "Date: {date} Time: {time}",
+"@commonCurrentDateTime": {
+    "placeholders": {
+        "date": {
+            "type": "DateTime",
+            "format": "yMd"
+        },
+        "time": {
+            "type": "DateTime",
+            "format": "Hm"
+        }
+    }
+},
+"commonCustomDateFormat": "Custom date format: {date}",
+"@commonCustomDateFormat": {
+    "placeholders": {
+        "date": {
+            "type": "DateTime",
+            "format": "EEE, M/d/y",
+            "isCustomDateFormat": "true"
+        }
+    }
+}
+
+}

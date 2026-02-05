@@ -1,0 +1,32 @@
+{
+  "start_screen_title":"مرحبًا بك في تطبيق الترجمة",
+  "change_language_discription":"اختر لغتك المفضلة",
+  "settings_screen_title":"الإعدادات",
+  "change_language_description":"اختر لغة التطبيق الواجهة",
+      "pageHomeWelcomeGender": "{gender, select, male {مرحبًا أيها الرجل!} female {مرحبًا أيها المرأة!} other {مرحبًا هناك!}}",
+      "commonCurrentDateTime": "التاريخ: {date} الوقت: {time}",
+"@commonCurrentDateTime": {
+    "placeholders": {
+        "date": {
+            "type": "DateTime",
+            "format": "yMd"
+        },
+        "time": {
+            "type": "DateTime",
+            "format": "Hm"
+        }
+    }
+},
+"commonCustomDateFormat": "تنسيق التاريخ المخصص: {date}",
+"@commonCustomDateFormat": {
+    "placeholders": {
+        "date": {
+            "type": "DateTime",
+            "format": "EEE, M/d/y",
+            "isCustomDateFormat": "true"
+        }
+    }
+}
+
+
+}
